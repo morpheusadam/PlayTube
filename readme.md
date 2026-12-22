@@ -141,3 +141,15 @@ Morpheus Adam — web developer, PHP, Laravel, Go.
 - GitHub: [morpheusadam](https://github.com/morpheusadam)
 - Website: [sam.zeonic.me](https://sam.zeonic.me)
 - Email: morpheusadam95@gmail.com
+
+<!-- jala:footer:start -->
+---
+
+### Connect & support
+
+- Website: [bineret.com](https://bineret.com)
+- Telegram: [@Bineretweb](https://t.me/Bineretweb)
+- GitHub: [@morpheusadam](https://github.com/morpheusadam)
+
+If this project is useful to you, a star helps other people find it.
+<!-- jala:footer:end -->

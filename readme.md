@@ -2,11 +2,13 @@
 
 PlayTube is a self-hosted PHP video CMS for running a YouTube-style video sharing and streaming site, aimed at content creators, agencies and media companies who want to host the platform themselves.
 
+[![Stars](https://img.shields.io/github/stars/morpheusadam/PlayTube?style=flat-square)](https://github.com/morpheusadam/PlayTube/stargazers) [![License](https://img.shields.io/github/license/morpheusadam/PlayTube?style=flat-square)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/morpheusadam/PlayTube?style=flat-square)](https://github.com/morpheusadam/PlayTube/commits) ![PHP](https://img.shields.io/badge/PHP-7.1%2B-777BB4?style=flat-square&logo=php&logoColor=white)
+
 Languages: [English](readme.md) · [فارسی (Persian)](readme-fa.md) · [Kurdî (Kurdish)](readme-kurdish.md)
 
 ![PlayTube](upload/screenshots/unnamed.png)
 
-## Overview
+## Why PlayTube
 
 PlayTube ships as a ready-to-deploy PHP application with a full admin panel, a multi-theme front end, and a versioned REST API that native mobile clients can talk to. Content is stored in MySQL and media is transcoded with FFmpeg. An optional Node.js and Socket.IO service adds real-time features on top of the core PHP application.
 
@@ -51,7 +53,7 @@ Current version: v3.1.1
 - The `shell_exec` PHP function enabled (required for FFmpeg)
 - A web server (Apache or Nginx) and a MySQL database
 
-## Installation
+## Quick start
 
 1. Upload all script files to your web server root via FTP, or place them in your localhost root directory.
 2. Open your browser and navigate to:

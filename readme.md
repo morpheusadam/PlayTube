@@ -141,7 +141,7 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
 Morpheus Adam — web developer, PHP, Laravel, Go.
 
 - GitHub: [morpheusadam](https://github.com/morpheusadam)
-- Website: [sam.zeonic.me](https://sam.zeonic.me)
+- Website: [bineret.com](https://bineret.com)
 - Email: morpheusadam95@gmail.com
 
 <!-- jala:footer:start -->
